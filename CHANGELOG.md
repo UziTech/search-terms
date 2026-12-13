@@ -1,3 +1,9 @@
+## [1.0.3](https://github.com/UziTech/search-terms/compare/v1.0.2...v1.0.3) (2026-12-13)
+
+### Bug Fixes
+
+* synchronize semantic release lockfile ([c3b3349](https://github.com/UziTech/search-terms/commit/c3b33490e0ed46c664c83e6bb213180e758bf37d))
+
 ## [1.0.2](https://github.com/UziTech/search-terms/compare/v1.0.1...v1.0.2) (2024-04-28)
 
 
